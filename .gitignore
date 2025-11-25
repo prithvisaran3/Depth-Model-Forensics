@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+results/
+examples/easy_chair.png
+examples/synthetic_*.png
+.ipynb_checkpoints/

@@ -1,0 +1,9 @@
+numpy
+pillow
+matplotlib
+scikit-image
+torch>=1.12
+torchvision
+opencv-python-headless>=4.5
+timm
+pytest
