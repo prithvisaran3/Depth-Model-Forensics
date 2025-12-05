@@ -1,9 +1,9 @@
-numpy
-pillow
-matplotlib
-scikit-image
-torch>=1.12
+torch
 torchvision
-opencv-python-headless>=4.5
+transformers
+pillow
+numpy<2.0
+matplotlib
+opencv-python-headless
+requests
 timm
-pytest

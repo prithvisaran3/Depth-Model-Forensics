@@ -1,8 +1,12 @@
+# Data and Results
+data/
+results/
+results_v2/
+results_blog_v2/
+
+# System
+.DS_Store
+
+# Python
 __pycache__/
 *.pyc
-.pytest_cache/
-.DS_Store
-results/
-examples/easy_chair.png
-examples/synthetic_*.png
-.ipynb_checkpoints/
