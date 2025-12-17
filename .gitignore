@@ -10,3 +10,6 @@ results_blog_v2/
 # Python
 __pycache__/
 *.pyc
+
+MEDIUM_BLOG.md
+email_draft.txt
